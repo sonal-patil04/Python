@@ -7,8 +7,8 @@ words = sentence.split()
 
 longest = words[0]
 
-for word in words:
-    if len(word) > len(longest):
-        longest = word
+for i in words:
+    if len(i) > len(longest):
+        longest = i
 
 print("Longest word: ", longest)
